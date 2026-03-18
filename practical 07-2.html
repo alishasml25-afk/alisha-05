@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute Page - John Smith</title>
+    
+    <!-- Internal CSS -->
+    <style>
+        /* Body styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: #2c3e50;
+            overflow: hidden;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+        }
+
+        /* Header section */
+        header {
+            background-color: #1abc9c;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        /* Container for main content */
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        /* Profile image */
+        .profile-img {
+            float: left;
+            margin-right: 20px;
+            border: 3px solid #1abc9c;
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Clear floats */
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        /* Section styling */
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #1abc9c;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            line-height: 1.6;
+        }
+
+        /* Footer styling */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Header section -->
+    <header>
+        <h1>John Smith</h1>
+        <p>A Tribute to an Inspirational Leader</p>
+    </header>
+
+    <!-- Main content -->
+    <div class="container clearfix">
+        <img src="https://via.placeholder.com/200" alt="John Smith" class="profile-img">
+
+        <section id="about">
+            <h2>About</h2>
+            <p>John Smith was an extraordinary person who dedicated his life to education and community service. His vision and leadership inspired countless people to make a difference.</p>
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <p>He received multiple awards for his outstanding contributions, including the National Leadership Award. He also founded organizations that promoted social development and innovation.</p>
+        </section>
+
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <p>This section can include memorable photos of John Smith, important events, and milestones from his life.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>For inquiries or to celebrate his legacy, you can contact the associated organizations or follow social media pages dedicated to his work.</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Tribute Page | Designed with ❤️
+    </footer>
+
+</body>
+</html>
